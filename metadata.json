@@ -1,0 +1,6 @@
+{
+  "name": "ÔN TẬP KIỂM TRA HK1 - MÔN TIN HỌC 12",
+  "description": "Ứng dụng ôn tập kiểm tra cuối học kỳ 1 môn Tin học lớp 12 gồm trắc nghiệm nhiều lựa chọn, trắc nghiệm Đúng – Sai và bài tập thực hành HTML/CSS kèm chấm điểm, đáp án và giải thích chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

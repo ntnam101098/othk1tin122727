@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Theme palette derived strictly from the attached swatch image */
+  --color-theme-sky: #80dfff;
+  --color-theme-sky-soft: #eef9ff;
+  --color-theme-sky-deep: #0369a1;
+
+  --color-theme-yellow: #fceb92;
+  --color-theme-yellow-soft: #fffbe6;
+  --color-theme-yellow-deep: #854d0e;
+
+  --color-theme-orange: #fa9a33;
+  --color-theme-orange-soft: #fff4e6;
+  --color-theme-orange-deep: #b45309;
+
+  --color-theme-coral: #ff5a5a;
+  --color-theme-coral-soft: #fff0f0;
+  --color-theme-coral-deep: #c81e1e;
+
+  --color-ink: #0f2940;
+  --color-ink-muted: #4b6780;
+  --color-canvas: #f6fbfe;
+  --color-line: #d6eaf5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    outline: 2px solid #0369a1;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
